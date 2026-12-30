@@ -6,7 +6,7 @@ An n8n workflow that scores a new lead with AI, alerts the team, and sends a per
 
 🎥 **Demo video:** [Watch on LinkedIn] https://www.linkedin.com/feed/update/urn:li:activity:7543725511408087040/
 
-![Workflow overview](images/workflow.png)
+![Workflow overview] https://github.com/AnsaAmeen/n8n-speed-to-lead/blob/main/workflow.png
 
 ## The problem
 
@@ -65,4 +65,5 @@ This is a demo project. The company, leads and phone numbers are fictional.
 
 **Ansa Ameen**, AI Automation Expert
 
-[Connect with me on LinkedIn] https://www.linkedin.com/in/ansa-ameen/
+Connect with me on LinkedIn
+https://www.linkedin.com/in/ansa-ameen/
