@@ -4,7 +4,7 @@ An n8n workflow that scores a new lead with AI, alerts the team, and sends a per
 
 **4.7 seconds** from form submission to personal email reply, measured in the recorded demo run.
 
-🎥 **Demo video:** [Watch on LinkedIn](ADD-YOUR-LINKEDIN-POST-LINK)
+🎥 **Demo video:** [Watch on LinkedIn] https://www.linkedin.com/feed/update/urn:li:activity:7543725511408087040/
 
 ![Workflow overview](images/workflow.png)
 
@@ -65,4 +65,4 @@ This is a demo project. The company, leads and phone numbers are fictional.
 
 **Ansa Ameen**, AI Automation Expert
 
-[Connect with me on LinkedIn](ADD-YOUR-LINKEDIN-PROFILE-LINK)
+[Connect with me on LinkedIn] https://www.linkedin.com/in/ansa-ameen/
