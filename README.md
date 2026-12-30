@@ -38,10 +38,7 @@ Service businesses often lose jobs because they reply to new leads too late. Thi
 
 | Slack alert | Email reply |
 |---|---|
-| ![Slack alert]
-https://github.com/AnsaAmeen/n8n-speed-to-lead/blob/main/slack-alert.png
-| ![Email reply]
-https://github.com/AnsaAmeen/n8n-speed-to-lead/blob/main/email-reply.png
+| ![Slack alert] https://github.com/AnsaAmeen/n8n-speed-to-lead/blob/main/slack-alert.png ![Email reply] https://github.com/AnsaAmeen/n8n-speed-to-lead/blob/main/email-reply.png
 
 ## Tools
 
